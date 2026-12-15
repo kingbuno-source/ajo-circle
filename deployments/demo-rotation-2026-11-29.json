@@ -1,0 +1,136 @@
+{
+  "network": "meTestnet",
+  "contract": "0x21ef3FE87ba703A6cfAd53ce6Ffa8A13252ca02a",
+  "circleId": 0,
+  "name": "Kingz Harbor Demo",
+  "contributionMEC": "0.01",
+  "roundDurationSeconds": 3600,
+  "maxMembers": 3,
+  "creator": "0xF0eb8Af75d07ef16b112fA22D4AD58155fFF19a5",
+  "members": [
+    "0x4408AFB4bF5c6B542D76456326f3fe9257Dae366",
+    "0xb83E272BEbDA52fE6A7A6C8D67aD9eA8324e2AcA"
+  ],
+  "payouts": [
+    {
+      "round": 1,
+      "recipient": "0xF0eb8Af75d07ef16b112fA22D4AD58155fFF19a5",
+      "amountMEC": "0.03"
+    },
+    {
+      "round": 2,
+      "recipient": "0x4408AFB4bF5c6B542D76456326f3fe9257Dae366",
+      "amountMEC": "0.03"
+    },
+    {
+      "round": 3,
+      "recipient": "0xb83E272BEbDA52fE6A7A6C8D67aD9eA8324e2AcA",
+      "amountMEC": "0.03"
+    }
+  ],
+  "transactions": [
+    {
+      "label": "createCircle",
+      "hash": "0x2a97675edf8e8e29d71cf349231ae5e373007b17b64cb503ee65af6e9c7029fb",
+      "blockNumber": 5576380
+    },
+    {
+      "label": "fund member 2 (0x4408AFB4bF5c6B542D76456326f3fe9257Dae366)",
+      "hash": "0xee0a5c9d5849190d5ded8516824be9253fd8912bb38971f987e6301823a3ccd1",
+      "blockNumber": 5576381
+    },
+    {
+      "label": "fund member 3 (0xb83E272BEbDA52fE6A7A6C8D67aD9eA8324e2AcA)",
+      "hash": "0xd91197701531828f758a6281316b6e8c998ecfe4fefd15dd127c27defb7878d9",
+      "blockNumber": 5576382
+    },
+    {
+      "label": "addVerifiedMember 0x4408AFB4bF5c6B542D76456326f3fe9257Dae366",
+      "hash": "0x738a4ffda6b589290e19e57efba5b40a8a9a03aa226105d850fb46747603c34b",
+      "blockNumber": 5576383
+    },
+    {
+      "label": "joinCircle member 2",
+      "hash": "0x94bc17d58ca23cadf461bfb3465204e4d6815efde48e82df7c847f493664a42b",
+      "blockNumber": 5576384
+    },
+    {
+      "label": "addVerifiedMember 0xb83E272BEbDA52fE6A7A6C8D67aD9eA8324e2AcA",
+      "hash": "0x071610a7154ba834c7af3eaef99af79abf5fb6c8343a40d0c8e1e97dbb906536",
+      "blockNumber": 5576385
+    },
+    {
+      "label": "joinCircle member 3",
+      "hash": "0xbe0049a388d51a54a872e7085283addaf66609ca412025a21b3006dd8708bd24",
+      "blockNumber": 5576386
+    },
+    {
+      "label": "round 1 contribute member 1",
+      "hash": "0xfee05b65bbbeb2edf294b1a4b2e0ce85e36fd3c4374f10c6ea4de943fe4c7009",
+      "blockNumber": 5576387
+    },
+    {
+      "label": "round 1 contribute member 2",
+      "hash": "0x3de4a7985ff81d2cf52e5e81e2ed189dfa30f1af71c883a2ef49a4c94956829e",
+      "blockNumber": 5576388
+    },
+    {
+      "label": "round 1 contribute member 3",
+      "hash": "0x6ea2df657689cba34a8ef2bc53cece89c5a92f450525bff3ee82f7a43745dc66",
+      "blockNumber": 5576389
+    },
+    {
+      "label": "round 1 payoutRound -> 0xF0eb8Af75d07ef16b112fA22D4AD58155fFF19a5",
+      "hash": "0xc7bd49ba33c3eacdeb307935ee7d1f9564a9fa6260c2c21f5ebd1652278b8dd4",
+      "blockNumber": 5576390
+    },
+    {
+      "label": "round 2 contribute member 1",
+      "hash": "0x575d222cbc9d900a360293d3f0148f9fa8aec8ba24a681e252b06bfee2f930fb",
+      "blockNumber": 5576391
+    },
+    {
+      "label": "round 2 contribute member 2",
+      "hash": "0xcb13497c7c27e7dcef26cf106c51c9a7ba556b274b6090069d2388d267e5a32b",
+      "blockNumber": 5576392
+    },
+    {
+      "label": "round 2 contribute member 3",
+      "hash": "0xe6b325ffdf96692cc0d814a088246ab5a3b3969db52ab69bc2d1988bd5902ca0",
+      "blockNumber": 5576393
+    },
+    {
+      "label": "round 2 payoutRound -> 0x4408AFB4bF5c6B542D76456326f3fe9257Dae366",
+      "hash": "0x00d3272381858dca6ee02f9d52997c0f5040d92f8f40602bec08f27e7f38b139",
+      "blockNumber": 5576394
+    },
+    {
+      "label": "round 3 contribute member 1",
+      "hash": "0x45339c97dade67be654747ff32370ad9df49b9c5ecc65826bade5e4c2ff3a345",
+      "blockNumber": 5576395
+    },
+    {
+      "label": "round 3 contribute member 2",
+      "hash": "0xc5bea6b11c26dcc961447e71441e374f2b5df3784ec747795c299c971e6a5d4e",
+      "blockNumber": 5576396
+    },
+    {
+      "label": "round 3 contribute member 3",
+      "hash": "0xc6357983ba4b10283ed51607c8f3c33d18778d335e0b7426719518186a751c10",
+      "blockNumber": 5576397
+    },
+    {
+      "label": "round 3 payoutRound -> 0xb83E272BEbDA52fE6A7A6C8D67aD9eA8324e2AcA",
+      "hash": "0x6aae46363f1904a257c0a406f1e128596dea3687778e974f13ae8b1a2231879b",
+      "blockNumber": 5576398
+    }
+  ],
+  "finalState": {
+    "active": false,
+    "currentRound": 4,
+    "potMEC": "0.0"
+  },
+  "ranAt": "2026-11-29T07:46:00.304Z",
+  "explorer_note": "The ME explorer at www.explorer-testnet.me does NOT index EVM transactions: its /api/rest/tx/<hash> returns an empty transaction list for these hashes (checked Nov 29, 2026, with and without the 0x prefix), and /transactions/<hash> renders Page Not Found. Proof of the rotation is the on-chain receipts verified live via the EVM RPC https://beta-hub-8545.explorer-testnet.me (eth_getTransactionReceipt status 1 for every tx) plus the final contract state (active=false, currentRound=4, pot=0).",
+  "rpc": "https://beta-hub-8545.explorer-testnet.me"
+}
