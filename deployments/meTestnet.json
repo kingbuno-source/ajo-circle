@@ -1,0 +1,9 @@
+{
+  "network": "meTestnet",
+  "contract": "AjoCircle",
+  "address": "0x21ef3FE87ba703A6cfAd53ce6Ffa8A13252ca02a",
+  "deploymentTx": "0x782aa2a5da54c5bdfd63b51cd9bbb14520a1d4c4b99dcbdd9d3ed50a590a6035",
+  "deployer": "0xF0eb8Af75d07ef16b112fA22D4AD58155fFF19a5",
+  "deployedAt": "2026-11-29T07:39:01.265Z",
+  "chainId": 400
+}
