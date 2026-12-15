@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ajo Circle — on-chain rotating savings</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- ethers.js v6 from CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/ethers@6.13.4/dist/ethers.umd.min.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Ajo Circle</h1>
+    <p class="tagline">Rotating savings (ajo / esusu), enforced on-chain — no one holds the money in between.</p>
+  </header>
+
+  <main>
+    <!-- Wallet -->
+    <section id="wallet-section" class="card">
+      <h2>Wallet</h2>
+      <p id="wallet-status">Not connected.</p>
+      <button id="connect-btn">Connect wallet</button>
+      <button id="add-network-btn" disabled>Add ME testnet to MetaMask</button>
+      <p class="hint">Needs MetaMask and ME Network testnet (chain ID 400). Contract is live at 0x21ef…ca02a — connect, then create or look up a circle.</p>
+    </section>
+
+    <!-- Create a circle -->
+    <section id="create-section" class="card">
+      <h2>Create a circle</h2>
+      <label>Name <input id="circle-name" type="text" placeholder="e.g. December Traders" /></label>
+      <label>Contribution per round (MEC) <input id="circle-contribution" type="number" step="0.01" min="0" placeholder="1" /></label>
+      <label>Round length
+        <select id="circle-round">
+          <option value="3600">1 hour (demo)</option>
+          <option value="86400">1 day</option>
+          <option value="604800" selected>7 days</option>
+        </select>
+      </label>
+      <label>Max members <input id="circle-max" type="number" min="2" max="50" value="10" /></label>
+      <button id="create-btn" disabled>Create circle</button>
+      <p id="create-status" class="status"></p>
+    </section>
+
+    <!-- Circles -->
+    <section id="circles-section" class="card">
+      <h2>Circles</h2>
+      <p class="hint">Circles you belong to, plus any circle ID you want to look up.</p>
+      <label>Look up circle ID <input id="lookup-id" type="number" min="0" value="0" /></label>
+      <button id="lookup-btn" disabled>Load circle</button>
+      <div id="circle-list"></div>
+    </section>
+
+    <!-- Activity -->
+    <section id="activity-section" class="card">
+      <h2>Recent activity</h2>
+      <p class="hint">Contributions and payouts from the contract, with transaction hashes.</p>
+      <ul id="activity-list"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>Ajo Circle — Kingz Harbor, MetaEarth HARBOR Hackathon 2026. Testnet demo; not audited.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
